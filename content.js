@@ -1,167 +1,57 @@
-/* Preserved verbatim copy from spielraum_academy_website & v4.docx */
-window.academyData = {
-  concepts: [
-    {
-      id: 'ess01',
-      type: 'ESS 01',
-      subtitle: 'Leadership and Effectiveness',
-      name: 'The Pirate Ship',
-      image: 'assets/images/ess01-pirate-ship.webp',
-      alt: 'ESS 01 The Pirate Ship architectural concept visualisation with sand bays and captain bridge',
-      question: 'Take the captain’s seat, then join the crew on shore. Whose idea changes the plan when one sand bay falls behind?',
-      prompt: 'Imagine that you are coordinating the crew, then imagine joining the people on shore. What changes when you see the challenge from another position?',
-      has3d: true,
-      modelPath: 'assets/3d/ess_01/index.html',
-      tags: [],
-      specs: '270 m² · Concept Study',
-      views: [
-        { label: 'Overview', src: 'assets/images/ess01-pirate-ship.webp', alt: 'ESS 01 The Pirate Ship overview with sand bays and captain bridge', caption: 'The Pirate Ship — an overview of ship and sand bays' },
-        { label: 'Side Elevation', src: 'assets/images/ess01-elevation.webp', alt: 'ESS 01 side elevation comparing captain and officer seat heights', caption: 'The captain always sits higher — side elevation' },
-        { label: 'Sand & Levers', src: 'assets/images/ess01-mechanics.webp', alt: 'ESS 01 mechanical lever and sand bay diagram', caption: 'Officers, levers and sand bays — team mechanics' },
-        { label: 'Site Plan', src: 'assets/images/ess01-site.webp', alt: 'ESS 01 270 m² site layout and sightlines', caption: '270 m² site layout — sightlines and crew roles' }
-      ]
-    },
-    {
-      id: 'ess02',
-      type: 'ESS 02',
-      subtitle: 'Reciprocal Learning',
-      name: 'The Tree of Reciprocal Learning',
-      image: 'assets/images/ess02-tree.webp',
-      alt: 'ESS 02 The Tree of Reciprocal Learning architectural concept study with speaking tube and tactile stations',
-      question: 'Describe a hidden scene so your partner can rebuild it. Swap roles and discover what each of you learns from the other.',
-      prompt: 'Imagine describing an arrangement that your partner cannot see. What helps you communicate? Now reverse the roles.',
-      has3d: false,
-      tags: ['Concept Monograph', '14 × 14 m · 196 m²'],
-      specs: '196 m² · Concept Site',
-      views: [
-        { label: 'Overview', src: 'assets/images/ess02-tree.webp', alt: 'ESS 02 The Tree of Reciprocal Learning architectural concept study', caption: 'The Tree of Reciprocal Learning — crown and hill' },
-        { label: 'Three Stations', src: 'assets/images/ess02-stations.webp', alt: 'ESS 02 three play stations: Feel, Describe and Mime', caption: '01 Feel, 02 Describe & Rebuild, 03 Mime a scene' },
-        { label: '14 × 14 m Plot', src: 'assets/images/ess02-site.webp', alt: 'ESS 02 14x14m site plan with terraced hillside', caption: 'One tree on a 14 × 14 m plot — 196 m² site plan' },
-        { label: 'Section & Route', src: 'assets/images/ess02-section.webp', alt: 'ESS 02 hill profile and inclusive ramp section', caption: 'Hill profile and speaking tube connection' }
-      ]
-    },
-    {
-      id: 'ess03',
-      type: 'ESS 03',
-      subtitle: 'Mental Models and Transformation',
-      name: 'The Awakening City',
-      image: 'assets/images/ess03-awakening-city.webp',
-      alt: 'ESS 03 The Awakening City architectural concept visualisation with Water, Energy and Mobility hubs',
-      question: 'Restore power to the city from three service hubs. When the team spreads out, who has the best view to give the signal?',
-      prompt: 'Imagine that each hub sees only part of the situation. How would you share information and decide together when to act?',
-      has3d: true,
-      modelPath: 'assets/3d/ess_03/index.html',
-      tags: [],
-      specs: '3 Hubs · 7 Cranks',
-      views: [
-        { label: 'Overview', src: 'assets/images/ess03-awakening-city.webp', alt: 'ESS 03 The Awakening City overview with Water, Energy and Mobility hubs', caption: 'The Awakening City — three hubs and central bell' },
-        { label: 'Story Clues', src: 'assets/images/ess03-story.webp', alt: 'ESS 03 Water, Energy and Mobility hub story clues', caption: 'Why has the city gone dark? — three hub clues' },
-        { label: 'Mobility Hub', src: 'assets/images/ess03-detail.webp', alt: 'ESS 03 Mobility Hub tram structure and cable ride', caption: 'Mobility Hub — tram station and overhead cable' },
-        { label: 'Crank Mechanics', src: 'assets/images/ess03-hub.webp', alt: 'ESS 03 close-up of hub cranks and accessible ramp', caption: 'Synchronised cranks and inclusive access ramp' }
-      ]
-    },
-    {
-      id: 'ess04',
-      type: 'ESS 04',
-      subtitle: 'Systems and Synergy',
-      name: 'Shared Islands',
-      image: 'assets/images/ess04-shared-islands.webp',
-      alt: 'ESS 04 Shared Islands aerial concept rendering showing Water Workshop, Sand Play Area and Cooling Lounge',
-      question: 'Share six energy points between water play, sand play and the cooling lounge. Can your group find a better balance than any one person alone?',
-      prompt: 'Imagine that each participant has a different priority. How might you negotiate a distribution that serves the group?',
-      has3d: true,
-      modelPath: 'assets/3d/ess_04/index.html',
-      tags: [],
-      specs: '3 Islands · 6 Energy Points',
-      views: [
-        { label: 'Overview', src: 'assets/images/ess04-shared-islands.webp', alt: 'ESS 04 Shared Islands aerial view of all three islands', caption: 'Shared Islands — three islands, six points to share' },
-        { label: 'Water Workshop', src: 'assets/images/ess04-water.webp', alt: 'ESS 04 Water Workshop pump and stainless steel channels', caption: 'Water Workshop — hand pump and dual stone basins' },
-        { label: 'Sand Play Area', src: 'assets/images/ess04-sand.webp', alt: 'ESS 04 Sand Play Area with timber crane and water channel', caption: 'Sand Play Area — timber crane and shared water stream' },
-        { label: 'Cooling Lounge', src: 'assets/images/ess04-lounge.webp', alt: 'ESS 04 Cooling Lounge hanging chair and misting playhouse', caption: 'Cooling Lounge — overhead misting and hanging chair' }
-      ]
-    },
-    {
-      id: 'ess05',
-      type: 'ESS 05',
-      subtitle: 'The Self-Learning Community',
-      name: 'The Growing House',
-      image: 'assets/images/ess05-hero-en.webp',
-      alt: 'Original ESS 05 concept rendering: the garden, house, bee shelter, plant station and willow theatre',
-      question: 'Explore the willow theatre, bee shelter and garden. Decide what to keep, what to change and what the next group can build on.',
-      prompt: 'Imagine arriving at a garden that another group has built. What would you keep, change or contribute for the people who come next?',
-      has3d: false,
-      tags: ['Multi-View Gallery', 'Community Garden'],
-      specs: 'ESS 05 · Origin Study',
-      views: [
-        { label: 'Overview', src: 'assets/images/ess05-garden.webp', alt: 'ESS05 overview of the complete garden', caption: 'The garden — an invitation to play' },
-        { label: 'The Growing House', src: 'assets/images/ess05-house.webp', alt: 'The Growing House with play stations, slide and flower planters', caption: 'One house, many ways to join in' },
-        { label: 'Play detail', src: 'assets/images/ess05-detail.webp', alt: 'Detail of the original ESS05 play environment', caption: 'A closer look at the play experience' },
-        { label: 'Activity table', src: 'assets/images/ess05-activity-table.webp', alt: 'Original ESS05 activity table with miniature spatial play scenarios', caption: 'The activity table — original ESS05 concept' }
-      ]
-    }
-  ],
-
-  ess05Views: [
-    {
-      src: 'assets/images/ess05-garden.webp',
-      alt: 'ESS05 overview of the complete garden',
-      caption: 'The garden — an invitation to play'
-    },
-    {
-      src: 'assets/images/ess05-house.webp',
-      alt: 'The Growing House with play stations, slide and flower planters',
-      caption: 'One house, many ways to join in'
-    },
-    {
-      src: 'assets/images/ess05-detail.webp',
-      alt: 'Detail of the original ESS05 play environment',
-      caption: 'A closer look at the play experience'
-    },
-    {
-      src: 'assets/images/ess05-activity-table.webp',
-      alt: 'Original ESS05 activity table with miniature spatial play scenarios',
-      caption: 'The activity table — original ESS05 concept'
-    }
-  ],
-
-  seminarTopics: [
-    'ESS — The scientific foundations of experiential play environments',
-    'Virtual ESS — Experiencing spatial concepts through guided reflection',
-    'Inclusive Playground Design',
-    'Shade and Climate-Responsive Play Environments',
-    'Play Hills and Three-Dimensional Landscape Design',
-    'Urban Sports and Active Public Spaces',
-    'Innovative Playground Concepts and Human Development'
-  ],
-
-  team: [
-    {
-      name: 'Dr. Dana Benedek',
-      role: 'Scientific Research & Methodology',
-      photo: 'assets/images/dana-profile.webp',
-      cls: 'dana',
-      bio: 'Dana’s research on school leadership informs the Academy’s Experiential Social Space (ESS) concepts and its approach to adult learning. In Virtual ESS seminars, participants explore a situation from different positions, take turns facilitating the discussion and agree on a change to try in their own team.'
-    },
-    {
-      name: 'Tibor Wilhelm Benedek',
-      role: 'Academy Development & European Education',
-      photo: 'assets/images/tibor-profile.webp',
-      cls: 'tibor',
-      bio: 'With an academic background in sociology and ten years of professional experience in the playground and safety surfacing industry, Tibor Wilhelm combines an understanding of social processes with practical industry knowledge. Within the Academy, he is responsible for seminar organisation, European educational activities, international partnerships and the development of professional learning formats. His approach focuses on interdisciplinary knowledge exchange beyond individual products and manufacturers.'
-    },
-    {
-      name: 'Chen Dongsong',
-      role: 'Asian Education & Intercultural Exchange',
-      photo: 'assets/images/chen-dongsong.webp',
-      cls: 'chen',
-      bio: 'With a background in sociology, Chen brings an intercultural perspective to the Academy. His role focuses on professional forums, seminars and continuing education across Asia. He connects European research and professional experience with Asian cultural contexts, regional requirements and practical challenges, supporting locally relevant educational formats.'
-    },
-    {
-      name: 'Simon Berschick',
-      role: 'Spatial Design & Applied Knowledge',
-      photo: 'assets/images/simon-berschick.webp',
-      cls: 'simon',
-      bio: 'Simon connects scientific concepts with the practical realities of spatial planning and design. His role focuses on exploring how research-informed approaches can be translated into meaningful, functional and context-sensitive play environments. Through seminars and interdisciplinary dialogue, he supports knowledge exchange between researchers, planners and practitioners, encouraging critical and constructive reflection on practical applications.'
-    }
-  ]
+const concepts=[
+  {name:'The Pirate Ship',type:'ESS 01',interactiveUrl:'3d/ess01-pirate-ship.html',question:'Take the captain’s seat, then join the crew on shore. Whose idea changes the plan when one sand bay falls behind?',prompt:'Imagine that you are coordinating the crew, then imagine joining the people on shore. What changes when you see the challenge from another position?'},
+  {name:'The Tree of Reciprocal Learning',type:'ESS 02',question:'Describe a hidden scene so your partner can rebuild it. Swap roles and discover what each of you learns from the other.',prompt:'Imagine describing an arrangement that your partner cannot see. What helps you communicate? Now reverse the roles.'},
+  {name:'The Awakening City',type:'ESS 03',interactiveUrl:'3d/ess03-awakening-city.html',question:'Restore power to the city from three service hubs. When the team spreads out, who has the best view to give the signal?',prompt:'Imagine that each hub sees only part of the situation. How would you share information and decide together when to act?'},
+  {name:'Shared Islands',type:'ESS 04',interactiveUrl:'3d/ess04-shared-islands.html',question:'Share six energy points between water play, sand play and the cooling lounge. Can your group find a better balance than any one person alone?',prompt:'Imagine that each participant has a different priority. How might you negotiate a distribution that serves the group?'},
+  {name:'The Growing House',type:'ESS 05',question:'Explore the willow theatre, bee shelter and garden. Decide what to keep, what to change and what the next group can build on.',prompt:'Imagine arriving at a garden that another group has built. What would you keep, change or contribute for the people who come next?'}
+];
+const conceptVisuals=[
+  {tagline:'Who sees the problem? Who can change the plan?',views:[['ess01-pirate-ship.webp','Original ESS01 Pirate Ship concept with sand bays, captain’s tower and crew','Overview']]},
+  {tagline:'Describe the scene. Rebuild it together.',views:[['ess02-tree.webp','Original ESS02 Tree of Reciprocal Learning with grassy hill and speaking tube','Overview']]},
+  {tagline:'The pumps have stopped. The tram stands still. Somewhere in the city, one picture holds the clue.',views:[['ess03-city.webp','Original ESS03 Awakening City with its three service hubs','Overview'],['ess03-story-pictures.webp','Original ESS03 story pictures showing the city before and after repair','Story pictures'],['ess03-hubs.webp','Original details of the ESS03 service hubs','Service hubs']]},
+  {tagline:'Three islands. Six points to share.',views:[['ess04-islands.webp','Original ESS04 Shared Islands overview showing three connected islands','Overview'],['ess04-planning-table.webp','Original ESS04 planning table with shared energy points','Planning table'],['ess04-water.webp','Original ESS04 water play island','Water play'],['ess04-sand.webp','Original ESS04 sand play island','Sand play']]},
+  {tagline:'A garden built by its community.',views:[['ess05-garden-updated.webp','Updated ESS05 overview with the angled miniature activity table at the back right beneath the house, yellow bucket on the pulley chain, four balcony flower boxes, and separate front-right water station','Overview'],['ess05-house.webp','Original Growing House with play stations, slide and flower planters','The Growing House'],['ess05-detail.webp','Original ESS05 play environment detail','Play detail'],['ess05-activity-table.webp','Original ESS05 activity table with miniature spatial play scenarios','Activity table']]}
+];
+const arrow='<span aria-hidden="true">↗</span>';
+const go=(href,label,alt=false)=>`<a class="action ${alt?'action-light':''}" href="${href}">${label} ${arrow}</a>`;
+const hero=(title,lead,img,alt,caption,theme='')=>`<section class="page-hero ${theme}"><div class="page-hero-copy"><h1>${title}</h1><p class="lead">${lead}</p></div><figure class="page-hero-media"><img src="assets/${img}" alt="${alt}" loading="eager"><figcaption>${caption}</figcaption></figure></section>`;
+const section=(heading,body,extra='')=>`<section class="editorial-section ${extra}"><div class="section-title"><h2>${heading}</h2></div><div class="section-body">${body}</div></section>`;
+const cta=(title,description,href,label)=>`<section class="page-cta"><div><h2>${title}</h2><p>${description}</p></div>${go(href,label,true)}</section>`;
+const person=(name,role,photo,cls,text)=>`<article class="person"><div class="portrait ${cls}"><img src="assets/${photo}" alt="${name}" loading="lazy"></div><div class="person-copy"><h3>${name}</h3><p class="role">${role}</p><p>${text}</p></div></article>`;
+const conceptList=concepts.map((c,i)=>{
+  const visual=conceptVisuals[i],view=visual.views[0],id=String(i+1).padStart(2,'0');
+  const actions=c.interactiveUrl
+    ? `<div class="concept-actions"><a class="action" href="${c.interactiveUrl}" target="_blank" rel="noopener noreferrer">Launch 3D Interaction ${arrow}</a><a class="action action-secondary" href="#virtual">Explore Virtual ESS ${arrow}</a></div>`
+    : go('#virtual','Explore Virtual ESS');
+  return `<article class="feature-concept" id="ess-${id}"><figure><img src="assets/${view[0]}" alt="${view[1]}" loading="lazy" decoding="async"><figcaption>${id==='05'?'Updated':'Original'} ESS${id} design visualisation</figcaption></figure><div class="concept-copy"><span class="concept-id">${c.type}</span><h3>${c.name}</h3><p class="concept-tagline">${visual.tagline}</p><p>${c.question}</p>${actions}</div></article>`;
+}).join('');
+const seminarTopics=['ESS — The scientific foundations of experiential play environments','Virtual ESS — Experiencing spatial concepts through guided reflection','Inclusive Playground Design','Shade and Climate-Responsive Play Environments','Play Hills and Three-Dimensional Landscape Design','Urban Sports and Active Public Spaces','Innovative Playground Concepts and Human Development'];
+const topicOptions=seminarTopics.map(s=>`<option value="${s}">${s}</option>`).join('');
+window.pages={
+ seminar:
+  hero('Book your Seminar','On-site or online. Bringing knowledge, experience and innovation to you.','scene-02_Presentation_ESS05.webp','Dana Benedek presenting the ESS05 concept to seminar participants','Seminar concept visualisation','seminar-hero')+
+  section('Knowledge in practice',`<p class="opening">The spielRaum Academy offers international seminars, workshops and professional training programmes for landscape architects, urban planners, educational institutions, municipalities, playground professionals and business partners.</p><p>We organise on-site training sessions across Europe and Asia and welcome opportunities to collaborate with partners in other regions. We also offer online seminars, bringing participants together regardless of location. Our seminars combine scientific insights, practical design knowledge, international experience and interactive learning methods.</p>`)+
+  `<section class="scene-gallery" aria-label="Seminar workshop"><figure><img src="assets/scene-01_Workshop_ESS05.webp" alt="The Academy team and participants gathered around a scale model of ESS05 The Growing House" loading="lazy" decoding="async" width="1280" height="720"><figcaption>Exploring a spatial concept together — seminar concept visualisation</figcaption></figure></section>`+
+  `<section class="topic-section"><h2>Seminar topics</h2><div class="topic-grid">${seminarTopics.map((topic,i)=>`<article><h3>${topic}</h3><button class="text-link" type="button" data-topic="${i}">Enquire about this topic <span aria-hidden="true">↗</span></button></article>`).join('')}</div></section>`+
+  section('A Dynamic Academy',`<p>We believe that knowledge should continuously evolve. Our seminar programme is therefore not limited to a fixed catalogue of topics. We actively welcome new ideas, regional challenges, research questions and interdisciplinary perspectives.</p><p>Together with our international partners, we develop customised training programmes that respond to local needs, cultural contexts and professional interests. Whether you are planning an individual workshop, a professional training session or an international educational event, we look forward to developing the right format together.</p><p class="statement">Your location. Your challenges. Our shared learning experience.</p>`)+
+  `<section class="enquiry-section" id="enquiry"><div><h2>Let’s plan your seminar.</h2><p>Choose an on-site seminar at your preferred location or an online seminar. Tell us about your group and interests so we can develop the right format together.</p><a class="inline-link" href="mailto:academy@spielbau.de">academy@spielbau.de</a></div><form id="enquiry-form"><div class="form-row"><label>Your name<input name="name" autocomplete="name" required></label><label>Organisation<input name="organisation" autocomplete="organization"></label></div><label>Email<input name="email" type="email" autocomplete="email" required></label><fieldset class="seminar-format"><legend>Seminar format</legend><div class="format-options"><label class="format-option"><input type="radio" name="format" value="On-site Seminar" checked required><span><strong>On-site Seminar</strong><small>At your preferred location.</small></span></label><label class="format-option"><input type="radio" name="format" value="Online Seminar" required><span><strong>Online Seminar</strong><small>Join from anywhere in the world.</small></span></label></div></fieldset><label id="location-field">Location<input name="location" autocomplete="address-level2" placeholder="City, country"></label><label>Seminar topic<select name="topic"><option>Customised seminar / other topic</option>${topicOptions}</select></label><label>Tell us about your group or event<textarea name="message" rows="4" placeholder="Preferred dates, number of participants, interests…"></textarea></label><button class="action" type="submit">Prepare email enquiry ${arrow}</button><p class="form-note">Opens your email application with the completed enquiry. Nothing is submitted automatically.</p></form></section>`,
+ people:
+  hero('People &amp; Science','Different perspectives. Shared knowledge. New possibilities.','scene-04_Outdoor_ESS05.webp','The Academy team and seminar participants discussing the real-scale Growing House concept outdoors','Seminar concept visualisation at ESS05','people-hero')+
+  section('An interdisciplinary approach',`<p class="opening">The spielRaum Academy brings together expertise from scientific research, sociology, spatial planning and the international playground industry.</p><p>Our interdisciplinary approach connects academic knowledge with professional experience, cultural perspectives and practical design challenges.</p>`)+
+  `<section class="people-section"><h2>Meet the team</h2><div class="people-grid">${person('Dr. Dana Benedek','Scientific Research &amp; Methodology','dana-profile.webp','dana','Dana’s research on school leadership informs the Academy’s Experiential Social Space (ESS) concepts and its approach to adult learning. In Virtual ESS seminars, participants explore a situation from different positions, take turns facilitating the discussion and agree on a change to try in their own team.')}${person('Tibor Wilhelm Benedek','Academy Development &amp; European Education','tibor-profile-v2.webp','tibor','With an academic background in sociology and ten years of professional experience in the playground and safety surfacing industry, Tibor Wilhelm combines an understanding of social processes with practical industry knowledge. Within the Academy, he is responsible for seminar organisation, European educational activities, international partnerships and the development of professional learning formats. His approach focuses on interdisciplinary knowledge exchange beyond individual products and manufacturers.')}${person('Chen Dongsong','Asian Education &amp; Intercultural Exchange','chen-dongsong.webp','chen','With a background in sociology, Chen brings an intercultural perspective to the Academy. His role focuses on professional forums, seminars and continuing education across Asia. He connects European research and professional experience with Asian cultural contexts, regional requirements and practical challenges, supporting locally relevant educational formats.')}${person('Simon Berschick','Spatial Design &amp; Applied Knowledge','simon-berschick.webp','simon','Simon connects scientific concepts with the practical realities of spatial planning and design. His role focuses on exploring how research-informed approaches can be translated into meaningful, functional and context-sensitive play environments. Through seminars and interdisciplinary dialogue, he supports knowledge exchange between researchers, planners and practitioners, encouraging critical and constructive reflection on practical applications.')}</div></section>`+
+  section('Our Educational Principles',`<p>The spielRaum Academy promotes interdisciplinary, research-informed and open professional dialogue. Our educational activities focus on knowledge exchange, critical reflection and innovative approaches rather than the promotion of individual products or manufacturers. We welcome different scientific perspectives, professional backgrounds and cultural experiences.</p>`)+
+  cta('Learn together.','Explore the science and experiences that connect our Academy.','#ess','Discover ESS'),
+ ess:
+  hero('Experiential Social Space','What if a playground could be more than a place to play?','scene-04_Outdoor_ESS05.webp','Updated ESS05 visualisation showing the Growing House, yellow bucket, activity table beneath the house at the rear right, and separate water station','ESS 05 — The Growing House · Concept visualisation','ess-hero')+
+  section('Play, experience and learning',`<p class="opening">ESS stands for Experiential Social Space. An ESS is a deliberately designed environment that connects play, human experience and learning. It invites people to explore, interact and reflect on how their actions affect one another.</p><p>By bringing scientific research and playground architecture together, the spielRaum Academy explores how the spaces we design can encourage creativity, social interaction and personal development.</p><p>We believe that play is not limited to childhood. It is a fundamental human process through which we explore, learn, connect and adapt throughout our lives.</p>`)+
+  section('The science behind play',`<p>Our work draws on Dr Dana Benedek’s application of the Competing Values Framework in her research on school leadership. Across our five ESS concepts, we bring ideas from management, team building and adult education into play. Children and adults can take turns leading, learn from one another and discover when a shared plan needs to change.</p><a class="inline-link" href="#people">People &amp; Science ${arrow}</a>`)+
+  `<section class="concept-section"><div class="section-intro"><h2>Five ESS concepts</h2><p>Explore the different ways we can learn with and from one another.</p></div><div class="ess-cards">${conceptList}</div></section>`+
+  cta('Experience the idea.','Discover how the scientific principles behind ESS can be explored in a guided seminar.','#virtual','Discover Virtual ESS'),
+ virtual:
+  hero('Virtual ESS','Don’t just understand the concept. Experience it.','scene-03_Virtual_ESS.webp','Chen Dongsong, Dana and Tibor Wilhelm exploring ESS05 with participants in an online meeting','Online seminar concept visualisation','virtual-hero')+
+  section('A different way to learn',`<p class="opening">Virtual ESS is an experiential seminar format developed to make the scientific principles behind our ESS concepts accessible through personal experience. Rather than simply presenting theoretical knowledge, we invite participants to mentally and emotionally engage with a designed play environment.</p><p>A trained facilitator guides participants through imagination, perspective-taking, spatial scenarios and structured reflection. The facilitator creates a supportive learning environment, encourages dialogue and helps participants connect their experiences with the scientific principles behind each ESS.</p><p>The approach draws on experiential learning, embodied cognition and reflective learning, connecting academic theory with individual experience. Participants are encouraged to change perspectives, question established mental models and explore alternative ways of thinking and interacting.</p>`)+
+  `<section class="virtual-formats" aria-label="Virtual ESS formats"><div class="virtual-format-grid" role="group" aria-label="Choose a Virtual ESS format"><button type="button" class="virtual-format" data-virtual-format="digital" aria-pressed="true"><span>Digital ESS</span></button><button type="button" class="virtual-format" data-virtual-format="online" aria-pressed="false"><span>Online ESS</span></button><button type="button" class="virtual-format" data-virtual-format="onsite" aria-pressed="false"><span>On-Site Seminar</span></button></div></section>`
 };
+window.academyConcepts=concepts;
+window.academyVisuals=conceptVisuals;
+window.academyTopics=seminarTopics;

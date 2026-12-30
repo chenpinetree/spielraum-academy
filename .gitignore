@@ -1,8 +1,0 @@
-.DS_Store
-.stitch/
-Dockerfile
-nginx.conf
-.dockerignore
-assets/3d/*/src/
-assets/3d/*/build.js
-assets/3d/*/index.template.html
